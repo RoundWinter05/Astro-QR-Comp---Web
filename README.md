@@ -17,8 +17,8 @@ Agrega aquí una **captura de pantalla** del resultado final de tu componente.
 
 ### 🔗 Enlaces del proyecto
 
-- **Repositorio en GitHub:** [Agrega aquí la URL de tu repositorio](https://github.com/RoundWinter05/Astro-QR-Comp---Web.git)
-- **Sitio desplegado (opcional):** [Agrega aquí la URL del proyecto desplegado, si usaste Vercel o Netlify](https://astro-qr-comp-d7pej6tty-roundwinter05s-projects.vercel.app/)
+- **Repositorio en GitHub:** [Link al respositorio](https://github.com/RoundWinter05/Astro-QR-Comp---Web.git)
+- **Sitio desplegado:** [Link al deployment Vercel](https://astro-qr-comp-d7pej6tty-roundwinter05s-projects.vercel.app/)
 
 ---
 
